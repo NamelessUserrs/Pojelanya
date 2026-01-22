@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(165, 42, 42, 0.753);
+  height: 50px;
+}
+header h1 {
+  color: rgb(243, 20, 20);
+}
+
+.nuu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ninau {
+  width: 50%;
+  height: 60%;
+  margin-top: 5%;
+  background-color: rgba(64, 14, 180, 0.521);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.ninau .text {
+  font-weight: bold;
+}
+.ninau img {
+  width: 35%;
+  height: 50%;
+}
+
+.nau {
+  margin: 25%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 50%;
+  height: 60%;
+  margin-top: 2%;
+}
+.nau .poj {
+  background-color: blueviolet;
+  width: 250px;
+}
+.nau .text {
+  font-weight: bold;
+}
+.nau .stix {
+  background-color: red;
+  width: 250px;
+}/*# sourceMappingURL=style.css.map */
